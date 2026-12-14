@@ -2,30 +2,30 @@
 
 ## Product intent & audience
 
-- Product: "Minchi Business" — a marketing/landing site presenting a platform that brings scattered business information (sales, bills, receipts, bank records) together into one organized system.
+- Product: "Minchi Business" — a marketing site presenting a platform that organizes scattered business information (sales, bills, receipts, bank records) into one system, producing organized, structured, verified, approved, audit-ready, accurate data/reports/dashboards. Minchi AI answers questions from approved records.
 - Site structure (Vite + React): Home, Who We Serve, How It Works, AI page.
-- Audience: small/business owners who need organized records; messaging emphasizes clarity and understanding of their data.
+- Audience: business users, split into two segments — Businesses and Professionals (Professionals tied to an upcoming "Minchi Pro" network).
 
 ## Brand personality & voice
 
-- Clear, reassuring, benefit-driven copy; headlines summarize the value of organized business information.
-- Prefers distinct, non-repetitive headlines per page — user flagged duplicate content across pages as an issue.
+- Clear, reassuring, benefit-driven copy; distinct, non-repetitive headlines per page (user flagged duplication as an issue).
+- Homepage now sells outcomes; product page keeps how-it-works detail — pages must not mirror each other.
 
 ## Visual design & UX direction
 
-- Uses product mockups styled as "app windows" (bank matching, AI suggestion cards, report sparklines, AI insight cards); each composition should be unique within and across pages.
-- Illustrated animated graphics are valued for comprehension:
-  - Animated "scattered info → organized platform" flow diagram (Sales, Bills, Receipts, Bank flowing in, growing bars) in Home's Problem section.
-  - Animated 4-step journey (Record → Organize → Process → Understand) with gradient connector and pulsing nodes in How It Works (page hero + Home section).
-  - Self-drawing sparkline charts next to report/AI content.
-- Animations must respect `prefers-reduced-motion`; keyframes defined in dedicated CSS.
-- Keep the component tree clean — remove unused/leftover illustration components.
+- Product mockups styled as "app windows" (bank matching, AI suggestion/insight cards, report sparklines); each composition unique within and across pages.
+- Animated illustrated graphics valued for comprehension: scattered-info→platform flow diagram (Home Problem section), animated 4-step journey (Record→Organize→Process→Understand) in How It Works + Home, self-drawing sparklines.
+- Homepage now includes an animated "how information earns your trust" verification chain, a six-part outcome grid (Organized, Structured, Verified, Approved, Audit-ready, Accurate), reports/dashboards section with an example Minchi AI answer drawn from approved records, and a bank-matching verification-trail section.
+- Navbar uses a "Discover" dropdown grouping: Who We Serve — Businesses, Who We Serve — Professionals (anchors to professionals section), and How It Works.
+- Animations respect `prefers-reduced-motion`; keyframes in dedicated CSS; keep component tree free of unused illustration components.
 
 ## Decisions, constraints & rationale
 
-- De-duplication decisions (user-driven): shared closing headline removed from Who We Serve (replaced with its own); repeated product-card pairs across Home/AI replaced with distinct compositions; three unused illustration components deleted.
+- Homepage differentiated from product page by leading with outcomes (user-driven; pages previously looked identical).
+- Professionals link is an anchor into the Who We Serve page's professionals section rather than a separate page; mobile menu highlighting is page-based, not section-based.
 - Verified via typecheck + build before delivery.
 
 ## Open questions & assumptions
 
-- Preferred prominence and placement of the animated diagrams not yet confirmed — user may want them more/less prominent or relocated.
+- Whether Businesses and Professionals should become fully separate pages (user may request later).
+- Preferred prominence/placement of animated diagrams still unconfirmed.

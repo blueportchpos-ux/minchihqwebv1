@@ -103,21 +103,40 @@ export default function Serve() {
       </section>
 
       {/* Considered approach */}
-      <section className="relative py-24 lg:py-32 bg-navy-50/40">
+      <section id="professionals" className="relative py-24 lg:py-32 bg-navy-50/40 scroll-mt-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-          <div className="max-w-3xl">
-            <Reveal>
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">Our approach</span>
-            </Reveal>
-            <Reveal delay={1}>
-              <h2 className="mt-5 font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tightest text-navy-800">
-                A considered approach to every business.
-              </h2>
-            </Reveal>
+          <div className="grid gap-12 lg:grid-cols-2 items-start">
+            <div className="max-w-3xl">
+              <Reveal>
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">For professionals</span>
+              </Reveal>
+              <Reveal delay={1}>
+                <h2 className="mt-5 font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tightest text-navy-800">
+                  Work from records you can rely on.
+                </h2>
+              </Reveal>
+              <Reveal delay={2}>
+                <p className="mt-6 text-lg text-navy-500 leading-relaxed">
+                  Accountants, bookkeepers and advisors do their best work from organized records. As the ecosystem grows, Minchi Pro will connect professionals with Minchi Business users seeking accounting, bookkeeping, tax, reporting and advisory support — with professionals setting their own charges and submitting estimates through the platform.
+                </p>
+              </Reveal>
+              <Reveal delay={3}>
+                <Link
+                  to="/pro"
+                  className="group mt-8 inline-flex items-center gap-2 rounded-full bg-navy-800 px-7 py-4 text-sm font-semibold text-white transition-all duration-300 hover:bg-navy-700 hover:gap-3"
+                >
+                  Learn about Minchi Pro
+                  <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5" />
+                </Link>
+              </Reveal>
+            </div>
             <Reveal delay={2}>
-              <p className="mt-6 text-lg text-navy-500 leading-relaxed">
-                We focus on doing right by the businesses we serve — quality service, careful handling of information and honest guidance about what Minchi can and cannot do yet. That means growing deliberately, introducing new services only when they are ready, and treating every customer's records with the care we would want for our own.
-              </p>
+              <div className="rounded-3xl border border-navy-100 bg-white p-8">
+                <h3 className="font-display text-lg font-semibold text-navy-800">A considered approach to every business.</h3>
+                <p className="mt-4 text-sm leading-relaxed text-navy-500">
+                  We focus on doing right by the businesses we serve — quality service, careful handling of information and honest guidance about what Minchi can and cannot do yet. That means growing deliberately, introducing new services only when they are ready, and treating every customer's records with the care we would want for our own.
+                </p>
+              </div>
             </Reveal>
           </div>
         </div>

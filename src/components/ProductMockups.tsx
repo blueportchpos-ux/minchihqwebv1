@@ -145,6 +145,30 @@ export function BankMatchCard() {
   );
 }
 
+export function AiAnswerCard() {
+  return (
+    <div className="rounded-2xl border border-navy-100 bg-white p-5 shadow-[0_24px_60px_-24px_rgba(21,22,42,0.2)]">
+      <div className="flex items-center gap-2">
+        <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg gradient-brand">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-3.5 w-3.5">
+            <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" />
+          </svg>
+        </span>
+        <p className="text-xs font-semibold text-navy-800">Minchi AI</p>
+      </div>
+      <div className="mt-4 rounded-xl bg-navy-800 px-4 py-3">
+        <p className="text-[11px] font-medium text-white">Which expense grew the most this quarter?</p>
+      </div>
+      <div className="mt-2.5 rounded-xl bg-navy-50/70 px-4 py-3">
+        <p className="text-[11px] leading-relaxed text-navy-600">
+          Marketing grew <span className="font-semibold text-navy-800">+38%</span> — from <span className="font-semibold text-navy-800">LKR 214,000</span> to <span className="font-semibold text-navy-800">LKR 295,000</span>. Based on <span className="font-semibold text-navy-800">26 approved records</span> this quarter.
+        </p>
+        <p className="mt-2 text-[10px] text-navy-400">Every answer traces back to verified records.</p>
+      </div>
+    </div>
+  );
+}
+
 export function AppGridMockup({ children, className = '' }: { children: React.ReactNode; className?: string }) {
   return (
     <div className={`relative overflow-hidden rounded-2xl border border-navy-100 bg-white p-5 shadow-[0_24px_60px_-24px_rgba(21,22,42,0.2)] ${className}`}>

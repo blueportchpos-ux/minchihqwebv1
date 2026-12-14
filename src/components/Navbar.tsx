@@ -19,19 +19,12 @@ interface NavGroup {
 
 const groups: NavGroup[] = [
   {
-    label: 'Who We Serve',
-    paths: ['/serve'],
+    label: 'Discover',
+    paths: ['/serve', '/how-it-works'],
     items: [
-      { label: 'Who We Serve', to: '/serve', desc: 'Businesses and professionals' },
-    ],
-  },
-  {
-    label: 'Company',
-    paths: ['/about', '/work', '/contact'],
-    items: [
-      { label: 'About Us', to: '/about', desc: 'The company behind Minchi' },
-      { label: 'Work With Us', to: '/work', desc: 'Join the team' },
-      { label: 'Contact Us', to: '/contact', desc: "Let's talk" },
+      { label: 'Who We Serve — Businesses', to: '/serve', desc: 'For businesses of every size' },
+      { label: 'Who We Serve — Professionals', to: '/serve#professionals', desc: 'For accountants and advisors' },
+      { label: 'How It Works', to: '/how-it-works', desc: 'From first record to clear picture' },
     ],
   },
 ];
@@ -181,26 +174,6 @@ export default function Navbar() {
               </div>
             </div>
 
-            <NavLink
-              to="/how-it-works"
-              className={({ isActive }) =>
-                `relative px-4 py-2 text-sm font-medium transition-colors duration-300 ${
-                  isActive ? 'text-navy-800' : 'text-navy-500 hover:text-navy-800'
-                }`
-              }
-            >
-              {({ isActive }) => (
-                <>
-                  How It Works
-                  <span
-                    className={`absolute left-4 right-4 -bottom-px h-px gradient-brand transition-transform duration-300 origin-left ${
-                      isActive ? 'scale-x-100' : 'scale-x-0'
-                    }`}
-                  />
-                </>
-              )}
-            </NavLink>
-
             {groups.map((g) => (
               <div
                 key={g.label}
@@ -296,17 +269,6 @@ export default function Navbar() {
           >
             <PlatformMenu layout="mobile" onNavigate={() => setMobilePlatformOpen(false)} />
           </div>
-
-          <NavLink
-            to="/how-it-works"
-            className={({ isActive }) =>
-              `block rounded-xl px-4 py-3.5 text-base font-medium transition-colors ${
-                isActive ? 'bg-navy-50 text-navy-800' : 'text-navy-600 hover:bg-navy-50'
-              }`
-            }
-          >
-            How It Works
-          </NavLink>
 
           {groups.map((g) => (
             <div key={g.label}>
