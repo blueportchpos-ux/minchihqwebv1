@@ -7,20 +7,19 @@ type FooterLink = { label: string; to?: string; href?: string };
 
 const columns: { title: string; links: FooterLink[] }[] = [
   {
-    title: 'Solutions',
+    title: 'Platform',
     links: [
       { label: 'Minchi Business', to: '/business' },
       { label: 'Minchi Apps', to: '/apps' },
       { label: 'Minchi AI', to: '/ai' },
-      { label: 'Minchi IoT', to: '/iot' },
-      { label: 'Minchi Pro', to: '/pro' },
+      { label: 'How It Works', to: '/how-it-works' },
     ],
   },
   {
-    title: 'Discover',
+    title: 'Who We Serve',
     links: [
-      { label: 'Who We Serve', to: '/serve' },
-      { label: 'How It Works', to: '/how-it-works' },
+      { label: 'Businesses', to: '/serve' },
+      { label: 'Professionals', to: '/pro' },
     ],
   },
   {
@@ -36,8 +35,7 @@ const columns: { title: string; links: FooterLink[] }[] = [
     links: [
       { label: 'Privacy', to: '/privacy' },
       { label: 'Terms', to: '/terms' },
-      { label: 'Log in', href: 'https://business.minchihq.com/login' },
-      { label: 'Sign up', href: 'https://business.minchihq.com/signup' },
+      { label: 'Access Minchi Business', href: 'https://app.minchihq.com/' },
     ],
   },
 ];
@@ -46,11 +44,11 @@ export default function Footer() {
   return (
     <footer className="bg-navy-800 text-white">
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 py-16 lg:py-20">
-        <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr_0.8fr_1fr_0.8fr]">
+        <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr_0.8fr_1fr_0.9fr]">
           <div>
             <Logo variant="white" />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-navy-200">
-              A modern business management company powered by technology. We help businesses manage information and operations more effectively.
+              MinchiHQ builds the Minchi ecosystem — a business recordkeeping platform with optional applications and intelligent processing.
             </p>
             <p className="mt-6 font-display text-2xl font-semibold tracking-tightest">
               Business. <span className="gradient-brand-text">Refreshed.</span>
@@ -87,8 +85,8 @@ export default function Footer() {
 
         <div className="mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <p className="text-xs text-navy-300">
-  © {new Date().getFullYear()}-{new Date().getFullYear() + 1} Minchi. All rights reserved.
-</p>
+            © {new Date().getFullYear()}-{new Date().getFullYear() + 1} Minchi. All rights reserved.
+          </p>
           <div className="flex items-center gap-2 text-xs text-navy-300">
             <span className="inline-block h-1.5 w-1.5 rounded-full gradient-brand animate-pulse-soft" />
             <span>Business. Refreshed.</span>

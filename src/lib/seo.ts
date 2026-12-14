@@ -9,7 +9,7 @@ export const organizationSchema = {
   url: SITE_URL,
   logo: `${SITE_URL}/Minchi_Logo.png`,
   description:
-    'Minchi is a connected business management and technology ecosystem combining management, people, technology and professional expertise.',
+    'MinchiHQ builds the Minchi ecosystem — a business recordkeeping platform with optional applications and intelligent processing. Business. Refreshed.',
   sameAs: [
     'https://facebook.com/minchihq',
     'https://instagram.com/minchihq',

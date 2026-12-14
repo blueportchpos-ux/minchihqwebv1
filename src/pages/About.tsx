@@ -11,15 +11,15 @@ import { baseSchemas, webPageSchema, breadcrumbSchema } from '../lib/seo';
 const values = [
   {
     title: 'Technology-enabled',
-    body: 'Proprietary technology sits at the core of everything we do — from gathering information to delivering organised records and reports.',
+    body: 'The Minchi platform sits at the core of everything we do — helping businesses record, organize and understand their own information.',
   },
   {
-    title: 'People-powered',
-    body: 'A dedicated operational team works alongside the technology, handling the processes that require human judgement and care.',
+    title: 'Intelligence where it helps',
+    body: 'Minchi AI supports the platform by reading documents, preparing records and suggesting matches — always with people in control of what is accepted.',
   },
   {
     title: 'Business-focused',
-    body: 'We exist to help businesses stay informed and in control, so owners can spend more time running their business and less time managing information.',
+    body: 'We exist to help businesses keep organized records, so owners can spend more time running their business and less time managing information.',
   },
 ];
 
@@ -30,7 +30,7 @@ const teamGroups = [
     name: 'Create Team',
     leaderId: 'leader-cio',
     leaderName: 'the CIO',
-    desc: 'Engineers and product builders who design and maintain the Minchi platform — the systems that collect, process and organise business information.',
+    desc: 'Engineers and product builders who design and maintain the Minchi platform — the systems that keep business information organized and supported by AI.',
   },
   {
     id: 'team-operate',
@@ -38,7 +38,7 @@ const teamGroups = [
     name: 'Operate Team',
     leaderId: 'leader-coo',
     leaderName: 'the COO',
-    desc: 'Information professionals who work directly with businesses: gathering records, verifying data and preparing the reports Minchi is known for.',
+    desc: 'The people who support Minchi customers day to day — onboarding, guidance and careful help with recordkeeping questions.',
   },
   {
     id: 'team-accelerate',
@@ -65,7 +65,7 @@ const managementTeam = [
     role: 'Chief Executive Officer',
     icon: 'crown',
     isCEO: true,
-    bio: 'Sets the vision and overall direction of Minchi — bringing technology and professional services together to refresh how businesses manage information.',
+    bio: 'Sets the vision and overall direction of Minchi — building a business recordkeeping platform that helps businesses bring their information together.',
   },
   {
     name: 'COO',
@@ -81,7 +81,7 @@ const managementTeam = [
     icon: 'cpu',
     leaderId: 'leader-cio',
     leads: 'team-create',
-    bio: 'Oversees the technology platform and AI capabilities — the systems that collect, process and organise business information at scale.',
+    bio: 'Oversees the technology platform and AI capabilities — the systems that keep business information organized and supported by intelligent processing at scale.',
   },
   {
     name: 'CRO',
@@ -99,7 +99,7 @@ const CEO_PROFILE: Leader = {
   role: 'Chief Executive Officer',
   icon: 'crown',
   fullBio:
-    'Sets the vision and overall direction of Minchi — bringing technology and professional services together to refresh how businesses manage information. From the first service in 2023 through every product since, the CEO has led Minchi step by step: building the operations team, shaping the ecosystem, and keeping every product aligned around one goal — a better way to manage business.',
+    'Sets the vision and overall direction of Minchi — building a business recordkeeping platform that helps businesses bring their information together. From the first service in 2023 through every product since, the CEO has led Minchi step by step: building the team, shaping the ecosystem, and keeping every product aligned around one goal — organized business information.',
   socials: {
     linkedin: 'https://linkedin.com/company/minchihq',
     email: 'minchihq@gmail.com',
@@ -112,7 +112,7 @@ const CHIEF_PROFILES: Record<string, Leader> = {
     role: 'Chief Operating Officer',
     icon: 'compass',
     fullBio:
-      'Leads day-to-day operations and the information processing team, ensuring every business receives consistent, high-quality service. The COO heads the Operate Team — the information professionals who gather records, verify data and prepare the reports Minchi is known for.',
+      'Leads day-to-day operations, ensuring every customer gets consistent, high-quality support on the Minchi platform. The COO heads the Operate Team — the people who onboard, guide and stand behind every customer.',
     socials: {
       linkedin: 'https://linkedin.com/company/minchihq',
       email: 'minchihq@gmail.com',
@@ -123,7 +123,7 @@ const CHIEF_PROFILES: Record<string, Leader> = {
     role: 'Chief Information Officer',
     icon: 'cpu',
     fullBio:
-      'Oversees the technology platform and AI capabilities — the systems that collect, process and organise business information at scale. The CIO heads the Create Team, the engineers and product builders behind the Minchi platform.',
+      'Oversees the technology platform and AI capabilities — the systems that keep business information organized and supported by intelligent processing at scale. The CIO heads the Create Team, the engineers and product builders behind the Minchi platform.',
     socials: {
       linkedin: 'https://linkedin.com/company/minchihq',
       email: 'minchihq@gmail.com',
@@ -148,7 +148,7 @@ const roadmap = [
   { year: '2025', title: 'Keenfor (Pvt) Ltd', status: 'Incorporation', done: false },
   { year: '2026', title: 'Minchi HQ', status: 'Digital Headquarters', done: false },
   { year: '2026', title: 'Minchi Apps', status: 'Everyday Business Operations', done: false },
-  { year: '2026', title: 'Minchi Business', status: 'Connected Business Management', done: false },
+  { year: '2026', title: 'Minchi Business', status: 'Business Recordkeeping Platform', done: false },
   { year: '2026', title: 'Minchi AI', status: 'Intelligent Business Insights', done: true},
   { year: '2027', title: 'Minchi Pro', status: 'Professional Services Network', done: true, next: true  },
   { year: '2028', title: 'Beyond Borders', status: 'Global Expansion', done: true },
@@ -159,15 +159,15 @@ export default function About() {
   return (
     <>
       <Seo
-        title="About Minchi | Business, Technology & Professional Services"
-        description="Minchi, by Keenfor (Pvt) Ltd, combines technology and professional services to help businesses manage information and operations more effectively."
+        title="About MinchiHQ | The Company Behind the Minchi Ecosystem"
+        description="MinchiHQ, by Keenfor (Pvt) Ltd, builds and operates the Minchi ecosystem — a business recordkeeping platform with optional applications and intelligent processing."
         path="/about"
         structuredData={[
           ...baseSchemas(),
           webPageSchema(
-            'About Minchi | Business, Technology & Professional Services',
+            'About MinchiHQ | The Company Behind the Minchi Ecosystem',
             '/about',
-            'Minchi combines technology and professional services to help businesses manage information and operations more effectively.'
+            'MinchiHQ builds and operates the Minchi ecosystem — organized business information for every business that needs it.'
           ),
           breadcrumbSchema([
             { name: 'Home', path: '/' },
@@ -177,8 +177,8 @@ export default function About() {
       />
       <PageHero
         eyebrow="About Minchi"
-        title={<>Technology and professional services, working together.</>}
-        subtitle="Minchi combines technology and professional services to help businesses manage information and operations more effectively."
+        title={<>The company behind the <span className="gradient-brand-text">Minchi ecosystem.</span></>}
+        subtitle="MinchiHQ builds and operates Minchi — a business recordkeeping platform with optional applications and intelligent processing, helping businesses bring their information together."
       >
         <Reveal delay={4}>
           <div className="mt-0 max-w-none">
@@ -219,7 +219,7 @@ export default function About() {
               </Reveal>
               <Reveal delay={2}>
                 <p className="mt-6 text-lg text-navy-500 leading-relaxed">
-                  MinchiHQ is where the company behind the Minchi products comes together — strategy, technology, operations and partnerships. It is the centre that keeps every Minchi product aligned around one goal: a better way to manage business.
+                  MinchiHQ is where the company behind the Minchi products comes together — strategy, technology, operations and partnerships. It is the centre that keeps every Minchi product aligned around one goal: organized business information for every business that needs it.
                 </p>
               </Reveal>
               <Reveal delay={3}>
@@ -383,7 +383,7 @@ export default function About() {
                       </span>
                     </div>
                     <p className="mt-3 max-w-2xl text-sm leading-relaxed text-navy-200">
-                      Sets the vision and overall direction of Minchi — bringing technology and professional services together to refresh how businesses manage information.
+                      Sets the vision and overall direction of Minchi — building a business recordkeeping platform that helps businesses bring their information together.
                     </p>
                   </div>
                   <span className="group/lnk inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-white transition-all duration-300 group-hover:gap-3 group-hover:bg-white/10">

@@ -9,12 +9,12 @@ import { baseSchemas, webPageSchema, breadcrumbSchema } from '../lib/seo';
 type Status = 'idle' | 'submitting' | 'success' | 'error';
 
 const interestOptions = [
-  'Business Management',
-  'Apps',
-  'AI',
-  'Professional Services',
-  'Investment / New Business Setup',
-  'Multi-location Businesses',
+  'Minchi Business',
+  'Minchi Apps',
+  'Minchi AI',
+  'Minchi Pro (future)',
+  'Partnership',
+  'Existing customer support',
   'Not sure',
 ] as const;
 
@@ -22,7 +22,7 @@ const CONTACT_EMAIL = 'minchihq@gmail.com';
 
 export default function Contact() {
   const [status, setStatus] = useState<Status>('idle');
-  const [interest, setInterest] = useState<string>('Business Management');
+  const [interest, setInterest] = useState<string>('Minchi Business');
   const [openedAt] = useState(() => Date.now());
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
@@ -37,7 +37,7 @@ export default function Contact() {
       // Silently accept so bots do not learn the form is protected.
       setStatus('success');
       form.reset();
-      setInterest('Business Management');
+      setInterest('Minchi Business');
       return;
     }
 
@@ -61,7 +61,7 @@ export default function Contact() {
       if (!res.ok) throw new Error('Submission failed');
       setStatus('success');
       form.reset();
-      setInterest('Business Management');
+      setInterest('Minchi Business');
     } catch {
       setStatus('error');
     }
@@ -71,14 +71,14 @@ export default function Contact() {
     <>
       <Seo
         title="Contact Minchi | Let's Talk"
-        description="Talk to the Minchi team about business management, apps, AI, professional services, investment and new business setup, or multi-location operations."
+        description="Talk to the Minchi team about Minchi Business, optional Apps, AI, partnerships, or support as an existing customer."
         path="/contact"
         structuredData={[
           ...baseSchemas(),
           webPageSchema(
             "Contact Minchi | Let's Talk",
             '/contact',
-            'Talk to the Minchi team about business management, apps, AI, professional services and investment.'
+            'Talk to the Minchi team about Minchi Business, optional Apps, AI, partnerships and support.'
           ),
           breadcrumbSchema([
             { name: 'Home', path: '/' },
@@ -89,7 +89,7 @@ export default function Contact() {
       <PageHero
         eyebrow="Contact"
         title={<>Let's talk.</>}
-        subtitle="Tell us about your business and which Minchi solution you're interested in. Our team will get back to you."
+        subtitle="Tell us about your business and what you're interested in. Our team will get back to you."
       />
 
       <section className="relative pb-24 lg:pb-32">
