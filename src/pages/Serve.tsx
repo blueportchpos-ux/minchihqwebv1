@@ -129,7 +129,7 @@ export default function Serve() {
         <div className="relative mx-auto max-w-4xl px-5 sm:px-8 lg:px-10 text-center">
           <Reveal>
             <h2 className="font-display text-4xl lg:text-5xl font-bold tracking-tightest text-white">
-              Bring your business information together.
+              Whatever your business, organized records help.
             </h2>
           </Reveal>
           <Reveal delay={1}>

@@ -4,6 +4,7 @@ import PageHero from '../components/PageHero';
 import Reveal from '../components/Reveal';
 import Seo from '../components/Seo';
 import { baseSchemas, webPageSchema, breadcrumbSchema } from '../lib/seo';
+import { JourneyDiagram } from '../components/EcosystemIllustrations';
 
 const APP_URL = 'https://app.minchihq.com/';
 
@@ -43,7 +44,9 @@ export default function How() {
         eyebrow="How it works"
         title={<>From first record to clear picture.</>}
         subtitle="The Minchi journey is simple: you manage your own records in Minchi Business, with AI assistance built in and optional apps when your operations call for them."
-      />
+      >
+        <JourneyDiagram className="w-full" />
+      </PageHero>
 
       {/* The eight-step journey */}
       <section className="relative pb-24 lg:pb-32">

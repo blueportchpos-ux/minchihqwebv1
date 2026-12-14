@@ -3,6 +3,7 @@ import { ArrowRight, Check, UtensilsCrossed, ShoppingBag, Building2, Briefcase, 
 import Reveal from '../components/Reveal';
 import Seo from '../components/Seo';
 import { BusinessAppWindow, RecordsCard, AiAssistCard, BankMatchCard } from '../components/ProductMockups';
+import { OrganizeFlow, JourneyDiagram, ReportSpark } from '../components/EcosystemIllustrations';
 import { baseSchemas, webPageSchema, breadcrumbSchema } from '../lib/seo';
 
 const APP_URL = 'https://app.minchihq.com/';
@@ -140,30 +141,35 @@ export default function Home() {
       {/* ===== Section 2 — The Problem ===== */}
       <section className="relative py-24 lg:py-32 bg-navy-50/40">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-          <div className="max-w-3xl">
-            <Reveal>
-              <h2 className="font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tightest text-navy-800">
-                Your business creates information every day. <span className="gradient-brand-text">Is it organized?</span>
-              </h2>
-            </Reveal>
-            <Reveal delay={1}>
-              <p className="mt-6 text-lg text-navy-500 leading-relaxed">
-                Every business generates financial information — through sales, purchases, expenses, payments, bank transactions, receipts, invoices and daily operations. When it is scattered across documents, spreadsheets, applications and people's memories, it becomes difficult to keep a clear picture of the business.
-              </p>
-            </Reveal>
+          <div className="grid items-center gap-12 lg:grid-cols-2">
+            <div className="max-w-3xl">
+              <Reveal>
+                <h2 className="font-display text-4xl lg:text-5xl font-bold leading-[1.05] tracking-tightest text-navy-800">
+                  Your business creates information every day. <span className="gradient-brand-text">Is it organized?</span>
+                </h2>
+              </Reveal>
+              <Reveal delay={1}>
+                <p className="mt-6 text-lg text-navy-500 leading-relaxed">
+                  Every business generates financial information — through sales, purchases, expenses, payments, bank transactions, receipts, invoices and daily operations. When it is scattered across documents, spreadsheets, applications and people's memories, it becomes difficult to keep a clear picture of the business.
+                </p>
+              </Reveal>
+              <Reveal delay={2}>
+                <div className="mt-8 flex flex-wrap gap-2">
+                  {problemSources.map((s) => (
+                    <span key={s} className="rounded-full border border-navy-100 bg-white px-4 py-2 text-xs font-medium text-navy-600">
+                      {s}
+                    </span>
+                  ))}
+                </div>
+              </Reveal>
+              <Reveal delay={3}>
+                <p className="mt-8 text-lg font-medium text-navy-700 leading-relaxed max-w-2xl">
+                  Minchi Business is the central place to organize this information — so you always have a clear picture of your business.
+                </p>
+              </Reveal>
+            </div>
             <Reveal delay={2}>
-              <div className="mt-8 flex flex-wrap gap-2">
-                {problemSources.map((s) => (
-                  <span key={s} className="rounded-full border border-navy-100 bg-white px-4 py-2 text-xs font-medium text-navy-600">
-                    {s}
-                  </span>
-                ))}
-              </div>
-            </Reveal>
-            <Reveal delay={3}>
-              <p className="mt-8 text-lg font-medium text-navy-700 leading-relaxed max-w-2xl">
-                Minchi Business is the central place to organize this information — so you always have a clear picture of your business.
-              </p>
+              <OrganizeFlow className="w-full" />
             </Reveal>
           </div>
         </div>
@@ -211,9 +217,10 @@ export default function Home() {
             </div>
             <Reveal delay={2}>
               <div className="relative">
-                <BusinessAppWindow />
-                <div className="mt-6">
-                  <BankMatchCard />
+                <BankMatchCard />
+                <div className="mt-6 rounded-2xl border border-navy-100 bg-white p-5 shadow-[0_24px_60px_-24px_rgba(21,22,42,0.2)]">
+                  <p className="text-xs font-semibold text-navy-800">Monthly report</p>
+                  <ReportSpark className="mt-3 w-full" />
                 </div>
               </div>
             </Reveal>
@@ -249,6 +256,7 @@ export default function Home() {
           </div>
 
           <Reveal delay={2}>
+            <JourneyDiagram className="mx-auto mt-14 w-full max-w-3xl" />
             <p className="mt-10 max-w-2xl text-sm leading-relaxed text-navy-200">
               You stay in control of your information. Every record can be reviewed and corrected — and organized records help you prepare information for accounting, taxation, reporting and other business requirements.
             </p>
@@ -320,8 +328,10 @@ export default function Home() {
             <Reveal>
               <div className="relative">
                 <AiAssistCard />
-                <div className="mt-6">
-                  <BankMatchCard />
+                <div className="mt-6 rounded-2xl border border-navy-100 bg-white p-5 shadow-[0_24px_60px_-24px_rgba(21,22,42,0.2)]">
+                  <p className="text-xs font-semibold text-navy-800">Insight</p>
+                  <p className="mt-1 text-[11px] text-navy-400">Expenses trending 8% lower this quarter</p>
+                  <ReportSpark className="mt-3 w-full" />
                 </div>
               </div>
             </Reveal>
