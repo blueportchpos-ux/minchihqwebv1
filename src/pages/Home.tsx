@@ -4,6 +4,7 @@ import Reveal from '../components/Reveal';
 import Seo from '../components/Seo';
 import SolutionCrossLinks from '../components/SolutionCrossLinks';
 import DocumentCollection from '../components/DocumentCollection';
+import CheckAccounts from '../components/CheckAccounts';
 import { PartnershipScene } from '../components/SceneIllustrations';
 import { baseSchemas, webPageSchema, breadcrumbSchema } from '../lib/seo';
 
@@ -230,6 +231,9 @@ export default function Home() {
       </section>
 
       <DocumentCollection />
+
+      {/* ===== Check Accounts ===== */}
+      <CheckAccounts />
 
       {/* ===== Trusted by growing businesses ===== */}
       <section className="relative pb-20 lg:pb-28">
