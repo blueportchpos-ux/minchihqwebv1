@@ -152,7 +152,7 @@ export default function Home() {
               <Reveal delay={1}>
                 <h1 className="mt-7 max-w-xl font-display text-5xl font-bold leading-[0.98] tracking-tightest text-navy-800 sm:text-6xl lg:text-7xl">
                   Your Business.<br />
-                  <span className="gradient-brand-text">One Headquarters.</span>
+                  <span className="gradient-brand-text">Digital Headquarters.</span>
                 </h1>
               </Reveal>
               <Reveal delay={2}>
