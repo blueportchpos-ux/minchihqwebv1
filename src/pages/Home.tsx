@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Check, Hotel, Building2, UtensilsCrossed, Palmtree, Network, LineChart, ShieldCheck, Users, Sparkles, RadioTower } from 'lucide-react';
+import { ArrowRight, Check, Hotel, Building2, UtensilsCrossed, Palmtree, Network, LineChart, ShieldCheck, Users, Sparkles } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import Seo from '../components/Seo';
 import SolutionCrossLinks from '../components/SolutionCrossLinks';
@@ -37,10 +37,10 @@ const pillars = [
     dark: false,
   },
   {
-    to: '/iot',
-    badge: 'Minchi IoT',
-    title: 'Your physical business, connected.',
-    body: 'Connected sensors and smart appliances watch cold rooms, energy and guest comfort around the clock — cutting waste and lifting service, automatically.',
+    to: '/solutions/apis',
+    badge: 'Minchi APIs',
+    title: 'Your business systems, connected.',
+    body: 'Enterprise connectivity that brings information and documents from external systems, applications and platforms into your MinchiHQ headquarters.',
     dark: true,
   },
 ];
@@ -68,12 +68,12 @@ const reasons = [
   {
     icon: Sparkles,
     title: 'One connected ecosystem',
-    body: 'Management, apps, intelligence, professionals and sensors work from the same truth — no more disconnected tools and scattered spreadsheets.',
+    body: 'Management, apps, intelligence, professionals and APIs work from the same truth — no more disconnected tools and scattered spreadsheets.'
   },
   {
-    icon: RadioTower,
-    title: 'Eyes on the physical business',
-    body: 'Connected sensors watch cold rooms, energy and equipment around the clock — so a problem is caught before it becomes a loss.',
+    icon: Network,
+    title: 'Connected business systems',
+    body: 'Minchi APIs connect supported external systems and applications with the same organised headquarters your business already relies on.'
   },
 ];
 
@@ -356,7 +356,7 @@ export default function Home() {
               { step: '02', title: 'Minchi manages', body: 'The Minchi Business team organises the information behind the scenes — verified, structured and reported.' },
               { step: '03', title: 'Professionals advise', body: 'Independent specialists work from the same organised records through Minchi Pro.' },
               { step: '04', title: 'AI answers', body: 'Minchi AI turns the organised data into plain-language insight for every decision.' },
-              { step: '05', title: 'Sensors watch', body: 'Minchi IoT keeps an eye on the physical business — temperatures, energy and equipment — around the clock.' },
+              { step: '05', title: 'Systems connect', body: 'Minchi APIs bring supported information and documents from external business systems into the same headquarters.' }
             ].map((s, i) => (
               <Reveal key={s.step} delay={((i % 5) + 1) as 1 | 2 | 3 | 4 | 5}>
                 <div className="h-full bg-navy-800 px-6 py-8">
@@ -445,7 +445,7 @@ export default function Home() {
           <div className="mt-12 grid gap-px overflow-hidden rounded-3xl border border-navy-100 bg-navy-100 sm:grid-cols-3">
             {[
               { value: '50+', label: 'cafes, restaurants, shops and villas run on Minchi every day' },
-              { value: '5', label: 'connected sections — Business, Apps, AI, Pro and IoT' },
+              { value: '5', label: 'connected sections — Business, Apps, AI, Pro and APIs' },
               { value: '1', label: 'platform where all your business information lives' },
             ].map((s) => (
               <div key={s.value} className="bg-white px-8 py-10 text-center sm:text-left">
