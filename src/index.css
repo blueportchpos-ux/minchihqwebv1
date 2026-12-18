@@ -74,75 +74,6 @@
   100% { transform: translateX(-50%); }
 }
 
-/* Animated diagrams (OrganizeFlow, JourneyDiagram, ReportSpark) */
-@keyframes source-in {
-  from { opacity: 0; transform: translateX(-14px); }
-  to { opacity: 1; transform: translateX(0); }
-}
-.organize-source {
-  opacity: 0;
-  animation: source-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-}
-@keyframes platform-in {
-  from { opacity: 0; transform: translateY(14px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-.organize-platform {
-  opacity: 0;
-  animation: platform-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) 1.4s forwards;
-  transform-box: fill-box;
-}
-@keyframes bar-grow {
-  from { transform: scaleY(0); }
-  to { transform: scaleY(1); }
-}
-.organize-bar {
-  transform-origin: bottom;
-  transform-box: fill-box;
-  opacity: 0;
-  animation: bar-grow 0.7s cubic-bezier(0.16, 1, 0.3, 1) 2s forwards;
-}
-@keyframes node-in {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-.journey-node {
-  opacity: 0;
-  animation: node-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-  transform-box: fill-box;
-}
-@keyframes ring-pulse {
-  0%, 100% { opacity: 0.9; }
-  50% { opacity: 0.25; }
-}
-.journey-ring {
-  animation: ring-pulse 2.6s ease-in-out infinite;
-  transform-box: fill-box;
-}
-@keyframes dash-flow {
-  to { stroke-dashoffset: -28; }
-}
-.flow-line {
-  opacity: 0;
-  animation: dash-flow 1.4s linear infinite, source-in 0.7s ease 0.3s forwards;
-}
-@keyframes draw-path {
-  from { stroke-dashoffset: 320; }
-  to { stroke-dashoffset: 0; }
-}
-.draw-path {
-  stroke-dasharray: 320;
-  animation: draw-path 2.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-}
-@keyframes dot-fade {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-.spark-dot {
-  opacity: 0;
-  animation: dot-fade 0.4s ease 2s forwards;
-}
-
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
@@ -151,11 +82,6 @@
     scroll-behavior: auto !important;
   }
   .reveal { opacity: 1; transform: none; }
-  .organize-source, .organize-platform, .organize-bar, .journey-node, .flow-line, .draw-path, .spark-dot {
-    opacity: 1 !important;
-    animation: none !important;
-  }
-  .journey-ring { animation: none !important; }
 }
 
 /* Scrollbar */
